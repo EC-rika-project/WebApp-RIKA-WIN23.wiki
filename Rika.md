@@ -46,6 +46,12 @@ Toast-meddelanden är korta notifikationer som visas högst upp i mitten av sida
 - **Beskrivning:** Används för att ge användaren generell information som inte kräver åtgärd. Detta meddelande är av informativ karaktär, till exempel "Nya uppdateringar är tillgängliga."
 - **Exempel:** När det finns nya funktioner eller uppdateringar som användaren bör känna till.
 
+### Så här fungerar Toast-meddelandena
+
+- **Position:** Meddelandena visas högst upp i mitten av sidan.
+- **Varaktighet:** Varje meddelande visas i cirka 5 sekunder som standard innan det försvinner automatiskt. Tiden kan justeras vid behov.
+- **Stäng-knapp:** Användaren kan manuellt stänga toast-meddelandet innan det försvinner automatiskt genom att klicka på en stäng-knapp.
+- **Funktion:** Toast-meddelandena används för att ge snabb feedback till användaren utan att störa deras arbetsflöde. De försvinner automatiskt, vilket gör dem idealiska för tillfällig information.
 
 
 
