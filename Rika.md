@@ -47,6 +47,9 @@ Så länge dessa innehåller Email så valideras alla på samma sätt.
 
 ### Placering av Valideringskoden
 För att valideringen ska fungera korrekt, se till att inkludera följande kod längst ner på sidan, precis före slutet av body-taggen:
+```razor
+<script defer src="~/js/validation.js"></script>
+```
 
 ## Toaster
 Nu har jag satt upp alla inställningar för att använda toast över hela web-appen. Denna funktion gör det möjligt att visa korta meddelanden till användaren, såsom bekräftelser, felmeddelanden och annan information, som en notifikation högst upp på sidan.
