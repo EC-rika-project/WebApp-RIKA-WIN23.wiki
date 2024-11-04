@@ -20,6 +20,28 @@ Nu har jag satt upp alla inställningar för att använda toast över hela web-a
 - Detta kommer att visas som en toast på sidan man omdirigeras till.
 
 ### Beskrivning av Toast-meddelanden
+Toast-meddelanden är korta notifikationer som visas högst upp i mitten av sidan. Dessa meddelanden är tillfälliga och försvinner automatiskt efter några sekunder, men de kan också stängas manuellt med en knapp. Här är de olika typerna av meddelanden och hur de fungerar:
+
+*Success
+
+Färg: Grön
+Beskrivning: Används för att bekräfta att en operation har lyckats. Detta meddelande visar för användaren att allt gick som planerat, till exempel "Ändringarna har sparats!".
+Exempel: När en användare sparar ett formulär utan problem eller slutför en uppgift.
+Error (Fel)
+
+Färg: Röd
+Beskrivning: Används när ett fel har inträffat. Detta meddelande informerar användaren om att något gick fel, och det kan finnas ett problem som behöver åtgärdas, till exempel "Ett fel uppstod. Försök igen senare."
+Exempel: Om en användare inte kan spara ett formulär på grund av ett serverfel.
+Warning (Varning)
+
+Färg: Gul
+Beskrivning: Används för att varna användaren om en situation som kan kräva uppmärksamhet. Det är inte ett kritiskt fel, men användaren bör vara medveten om varningen, till exempel "Din session går ut snart."
+Exempel: När användarens inloggningssession är på väg att löpa ut och de kan behöva logga in igen.
+Info (Information)
+
+Färg: Blå
+Beskrivning: Används för att ge användaren generell information som inte kräver åtgärd. Detta meddelande är av informativ karaktär, till exempel "Nya uppdateringar är tillgängliga."
+Exempel: När det finns nya funktioner eller uppdateringar som användaren bör känna till.
 
 
 
