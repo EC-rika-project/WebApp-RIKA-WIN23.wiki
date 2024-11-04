@@ -11,11 +11,11 @@ Valideringssystemet identifierar och tillämpar specifika regler baserat på nam
 
 **Exempel**
 För fält som har name-attribut som innehåller "Email", aktiveras e-postvalidering automatiskt. Detta kan omfatta fält med namn som:
-     ```csharp
-     public string Email { get; set; } = null!;
-     public string UserEmail { get; set; } = null!;
-     public string ContactEmail { get; set; } = null!;
-     ```
+```csharp
+public string Email { get; set; } = null!;
+public string UserEmail { get; set; } = null!;
+public string ContactEmail { get; set; } = null!;
+```
 Så länge dessa innehåller Email så valideras alla på samma sätt.
 
 ***E-postadress***
