@@ -51,6 +51,38 @@ För att valideringen ska fungera korrekt, se till att inkludera följande kod l
 <script defer src="~/js/validation.js"></script>
 ```
 
+### SCSS för Meddelandevisning
+Valideringssystemet har redan anpassad SCSS-styling för att visa feedback direkt till användaren vid fel eller korrekt ifyllda fält. Här är en sammanfattning av de stilar som används:
+
+```scss
+.input-validation-error {
+    border-bottom-color: #dc3545 !important;
+}
+
+.input-validation-success {
+    border-bottom-color: #28a745 !important;
+}
+
+.field-validation-error {
+    color: #dc3545;
+    font-size: 12px;
+    position: absolute;
+    bottom: -18px;
+    left: 0;
+    width: 100%;
+}
+
+.checkbox-group {
+    .field-validation-error {
+        position: static;
+        margin: 0;
+        font-size: 12px;
+        color: #dc3545;
+        display: block;
+    }
+}
+```
+
 ## Toaster
 Nu har jag satt upp alla inställningar för att använda toast över hela web-appen. Denna funktion gör det möjligt att visa korta meddelanden till användaren, såsom bekräftelser, felmeddelanden och annan information, som en notifikation högst upp på sidan.
 
