@@ -11,6 +11,7 @@ Nu har jag satt upp alla inställningar för att använda toast över hela web-a
      TempData["MessageType"] = "success"; // Välj mellan "success", "error", "warning", eller "info"
      ```
 - Detta kommer att visas som en toast på samma sida.
+---
 
      ```csharp
      TempData["Message"] = "Operation successful!";
