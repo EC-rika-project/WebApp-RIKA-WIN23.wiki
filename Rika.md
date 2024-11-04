@@ -45,6 +45,8 @@ Så länge dessa innehåller Email så valideras alla på samma sätt.
 ***Checkboxar***
 - **Krav:** Måste vara ikryssad för att gå vidare.
 
+### Feedback
+
 ## Toaster
 Nu har jag satt upp alla inställningar för att använda toast över hela web-appen. Denna funktion gör det möjligt att visa korta meddelanden till användaren, såsom bekräftelser, felmeddelanden och annan information, som en notifikation högst upp på sidan.
 
