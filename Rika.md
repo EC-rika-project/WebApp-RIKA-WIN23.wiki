@@ -7,7 +7,19 @@ Valideringssystemet i web-appen är implementerat för att säkerställa att anv
 - **Tomma fält:** Om ett obligatoriskt fält lämnas tomt, visas ett felmeddelande för att informera användaren om att fältet är obligatoriskt.
 
 ### Valideringsregler per fält
-Här är specifika regler för varje typ av fält, men de allmänna feedback-reglerna ovan gäller för samtliga.
+Valideringssystemet identifierar och tillämpar specifika regler baserat på name-attributet för varje fält. Genom att kontrollera om name innehåller ett visst ord (t.ex. "Email", "Password" eller "PhoneNumber") kan valideringen aktivera rätt funktion för fältet. Detta sker med hjälp av JavaScript-funktionen .includes(), som säkerställer att alla fält vars namn innehåller en relevant term valideras enligt rätt regler.
+
+**Exempel**
+För fält som har name-attribut som innehåller "Email", aktiveras e-postvalidering automatiskt. Detta kan omfatta fält med namn som:
+- Email
+- UserEmail
+- ContactEmail
+
+     ```csharp
+     TempData["Message"] = "Operation successful!";
+     TempData["MessageType"] = "success"; // Välj mellan "success", "error", "warning", eller "info"
+     ```
+Så länge dessa innehåller Email så valideras alla på samma sätt.
 
 ***E-postadress***
 - **Krav:** Fältet måste innehålla en giltig e-postadress i formatet a@a.se
