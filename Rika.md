@@ -17,6 +17,7 @@ Nu har jag satt upp alla inställningar för att använda toast över hela web-a
      TempData["MessageType"] = "success"; // Välj mellan "success", "error", "warning", eller "info"
      return RedirectToAction("SignIn");
      ```
+- Detta kommer att visas som en toast på sidan man omdirigeras till.
 
 
 
