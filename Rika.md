@@ -83,6 +83,19 @@ Valideringssystemet har redan anpassad SCSS-styling för att visa feedback direk
 }
 ```
 
+### Checkboxar och Validering
+```razor
+<div class="checkbox-group">
+    <div class="input-group">
+        <input asp-for="Form.TermsAndConditions" />
+        <label asp-for="Form.TermsAndConditions">
+            Jag godkänner <a asp-controller="About" asp-action="Terms">villkoren</a> och <a asp-controller="About" asp-action="Conditions">bestämmelserna</a>.
+        </label>
+    </div>
+    <span asp-validation-for="Form.TermsAndConditions"></span>
+</div>
+```
+
 ## Toaster
 Nu har jag satt upp alla inställningar för att använda toast över hela web-appen. Denna funktion gör det möjligt att visa korta meddelanden till användaren, såsom bekräftelser, felmeddelanden och annan information, som en notifikation högst upp på sidan.
 
