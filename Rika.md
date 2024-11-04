@@ -1,5 +1,40 @@
 ## Validation
+Valideringssystemet i web-appen är implementerat för att säkerställa att användaren fyller i alla fält korrekt innan formuläret skickas. Valideringen ger användaren omedelbar feedback och förhindrar inskickning av formuläret om något fält inte uppfyller kraven.
 
+### Feedback
+- **Grön kantlinje:** Indikerar att fältet är korrekt ifyllt.
+- **Röd kantlinje och felmeddelande:** Indikerar att fältet innehåller ett fel.
+- **Tomma fält:** Om ett obligatoriskt fält lämnas tomt, visas ett felmeddelande för att informera användaren om att fältet är obligatoriskt.
+
+### Valideringsregler per fält
+Här är specifika regler för varje typ av fält, men de allmänna feedback-reglerna ovan gäller för samtliga.
+
+***E-postadress***
+- **Krav:** Fältet måste innehålla en giltig e-postadress i formatet a@a.se
+
+***Lösenord***
+- **Krav:** Minst åtta tecken, inklusive minst en stor bokstav, en liten bokstav, en siffra och ett specialtecken.
+
+***Telefonnummer***
+- **Krav:** Exakt 10 siffror.
+
+***Postnummer***
+- **Krav:** Exakt 5 siffror.
+- **Formatering:** Fylls i automatiskt i formatet XXX XX för enklare läsning.
+
+***Kortnummer***
+- **Krav:** Exakt 16 siffror.
+- **Formatering:** Fylls automatiskt i formatet XXXX XXXX XXXX XXXX för enklare läsning.
+
+***Utgångsdatum***
+- **Krav:** Måste anges i formatet MM/YY.
+- **Formatering:** Fylls automatiskt i formatet MM/YY.
+
+***CVV***
+- **Krav:** Exakt 3 siffror.
+
+***Checkboxar***
+- **Krav:** Måste vara ikryssad för att gå vidare.
 
 ## Toaster
 Nu har jag satt upp alla inställningar för att använda toast över hela web-appen. Denna funktion gör det möjligt att visa korta meddelanden till användaren, såsom bekräftelser, felmeddelanden och annan information, som en notifikation högst upp på sidan.
