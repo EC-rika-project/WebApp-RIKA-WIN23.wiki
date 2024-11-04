@@ -84,6 +84,7 @@ Valideringssystemet har redan anpassad SCSS-styling för att visa feedback direk
 ```
 
 ### Checkboxar och Validering
+För att säkerställa att valideringsmeddelanden visas korrekt för checkboxar, behöver varje checkbox omges av en div med klassnamnet checkbox-group. Detta hjälper till att positionera felmeddelanden korrekt under checkboxen och göra layouten tydligare.
 ```razor
 <div class="checkbox-group">
     <div class="input-group">
