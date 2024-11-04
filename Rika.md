@@ -22,11 +22,11 @@ Nu har jag satt upp alla inställningar för att använda toast över hela web-a
 ### Beskrivning av Toast-meddelanden
 Toast-meddelanden är korta notifikationer som visas högst upp i mitten av sidan. Dessa meddelanden är tillfälliga och försvinner automatiskt efter några sekunder, men de kan också stängas manuellt med en knapp. Här är de olika typerna av meddelanden och hur de fungerar:
 
-**Success**
+***Success***
 
-Färg: Grön
-Beskrivning: Används för att bekräfta att en operation har lyckats. Detta meddelande visar för användaren att allt gick som planerat, till exempel "Ändringarna har sparats!".
-Exempel: När en användare sparar ett formulär utan problem eller slutför en uppgift.
+- **Färg:** Grön
+- **Beskrivning:** Används för att bekräfta att en operation har lyckats. Detta meddelande visar för användaren att allt gick som planerat, till exempel "Ändringarna har sparats!".
+- **Exempel:** När en användare sparar ett formulär utan problem eller slutför en uppgift.
 Error (Fel)
 
 Färg: Röd
